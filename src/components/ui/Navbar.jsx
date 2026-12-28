@@ -15,7 +15,7 @@ function Navbar() {
       <nav className="w-full bg-surface px-4 py-3 flex items-center justify-between lg:flex-row shadow-md">
         <div className="w-full flex items-center lg:justify-center">
           <Link to="/" className="flex min-w-42">
-            <img src="./logo.svg" alt="logo" className="w-42 md:w-42 lg:w-48" />
+            <img src="/logo.svg" alt="logo" className="w-42 md:w-42 lg:w-48" />
           </Link>
           <NavbarLinks
             className="hidden md:flex items-center justify-center gap-1 lg:gap-2 ml-5"

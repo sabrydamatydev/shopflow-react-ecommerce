@@ -10,8 +10,9 @@ function App() {
         <Routes>
           <Route path='/' element={"Home"} />
           <Route path='/products' element={"Shop"} >
-          <Route path='/products/deals' element={"Deals"} />
           </Route>
+          <Route path='/products/deals' element={"Deals"} />
+          <Route path='/products/wishlist' element={"Wishlist"} />
           <Route path='/products/:id' element={"ProductDetails"} />
           <Route path='/cart' element={"Cart"} />
           <Route path='/login' element={"Login"} />
