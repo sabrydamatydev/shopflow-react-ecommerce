@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import NavbarActions from "./navbar/NavbarActions";
 import NavbarLinks from "./navbar/NavbarLinks";
 import SearchBar from "./SearchBar";
+import CartBadge from "./navbar/CartBadge";
 
 function Navbar() {
   const [isActiveMenu, setActiveMenu] = useState(false);
@@ -28,9 +29,12 @@ function Navbar() {
         </div>
 
         <div className="flex md:hidden items-baseline gap-4 justify-around">
-          <span>
+          <>
+            <CartBadge path={"/cart"} />
+          <Link to={"/cart"}>
             <ShoppingCart size={28} />
-          </span>
+          </Link>
+          </>
           <button
             type="button"
             aria-label={isActiveMenu ? "Close navigation menu" : "Open navigation menu"}
